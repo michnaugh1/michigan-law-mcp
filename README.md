@@ -3,8 +3,19 @@
 An MCP server that gives Claude and other agents access to Michigan statutes and rules from a
 local SQLite store refreshed by a daily job.
 
-MIT-licensed (see `LICENSE`). This repository is the code only: no copy of the Michigan Compiled
-Laws is included or distributed. **If you're standing up your own instance**, read `NOTICE` and
+MIT-licensed (see `LICENSE`). The license covers the software, not the legal text. The working database
+is not included; you build your own by running an ingest. `tests/data/` does include some real source
+material, used to test the parsers:
+
+* **From the Michigan Legislature:** the 1963 Constitution, MCL chapters 2, 37 and 131, and a few sample
+  section, act and bill-status pages and update feeds.
+* **From the Michigan courts:** Michigan Court Rules chapters 1-9, the Michigan Rules of Evidence, one model
+  criminal jury instruction (M Crim JI 5.1), and short website excerpts.
+
+These are dated, unofficial copies that are not kept current. Do not rely on them as the law; use the
+official sources.
+
+**If you're standing up your own instance**, read `NOTICE` and
 `docs/lsb-reply-2026-09-21.md` first -- they cover what the Michigan Legislature has said about
 automated access, rate limits, and reuse, as of 2026-09-21. That understanding was reached for
 this project specifically; running your own instance means keeping to it yourself (a real
@@ -26,8 +37,8 @@ a full end-to-end ingest (3,777 documents, 22 chapters, one run); see "Real chap
 each one exercised, including `Chapter 760.xml`'s `MultiChapter` case (one file legitimately spanning 20 chapters).
 `MclWebSource` and `MclXmlWebSource` fetch chapters through the polite client (the Legislature has permitted automated
 access, see below); `MclXmlWebSource` discovers chapters from the directory listing (`manifest.py`). `mlaw ingest
---source mcl-files|mcl-xml-files` loads chapter files saved by hand. Fixture text is prefixed `[FIXTURE]` and is not
-real law.
+--source mcl-files|mcl-xml-files` loads chapter files saved by hand. Text in `fixtures/` is prefixed
+`[FIXTURE]` and is not real law; `tests/data/` holds real source material, as described above.
 
 ## Quick start (fixtures)
 

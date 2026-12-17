@@ -25,6 +25,6 @@ SOFTWARE.
 This license covers the software in this repository only: the crawler, parsers,
 database schema, ingest pipeline, and MCP server. It does not cover, and does not
 grant any rights to, the text of the Michigan Compiled Laws or any other content
-published by the Michigan Legislature or the State of Michigan. That text is not
-included in this repository (see NOTICE) and is not the copyrighted work of any
-contributor to this project.
+published by the Michigan Legislature, the Michigan courts, or the State of
+Michigan. Some of that content is included in tests/data/ for testing only (see
+NOTICE). It is not the copyrighted work of any contributor to this project.

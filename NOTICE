@@ -1,6 +1,12 @@
-This repository is open-source software (see LICENSE). It does not distribute a copy of the
-Michigan Compiled Laws, and none is bundled with it: `fixtures/` contains only synthetic
-"[FIXTURE]" text used by the test suite.
+This repository is open-source software (see LICENSE). It does not include the working database
+or a complete copy of the Michigan Compiled Laws. `fixtures/` contains only synthetic "[FIXTURE]"
+text. `tests/data/` contains real material published by the Michigan Legislature and the Michigan
+courts, included only to test the parsers. Those files are dated, unofficial copies, are not kept
+current, and are not covered by this project's software license.
+
+The Legislature's reply described below concerns the Legislature's own material. It does not
+address material published by the Michigan courts. The courts.michigan.gov robots.txt disallows
+automated access, so the court files here were saved by hand.
 
 If you run your own instance, you will fetch statutory text yourself, from
 https://legislature.mi.gov/documents/mcl/ (the Legislature's own machine-readable XML) and/or
